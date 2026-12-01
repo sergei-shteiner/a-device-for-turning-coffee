@@ -1,0 +1,6 @@
+name = "CoffeeAudit"
+version = "0.1.0"
+defaultTargets = ["CoffeeAudit"]
+
+[[lean_lib]]
+name = "CoffeeAudit"
