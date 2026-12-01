@@ -8,6 +8,7 @@ from tempfile import TemporaryDirectory
 HERE = Path(__file__).resolve().parent
 READER = HERE / 'diary.html'
 QUESTION_INDEX = HERE.parent / 'research' / 'questions.md'
+PUBLIC_READER = 'https://sergei-shteiner.github.io/a-device-for-turning-coffee/edition/diary.html'
 
 
 def block_span(source, name):
@@ -44,8 +45,7 @@ def load_reader(path=READER):
 def question_markdown(rows):
     parts = ['# Questions from the diary', '',
              'Each question opens its answer on the page where the artist raised it. '
-             'The chapter links open the corresponding research in this repository. '
-             'To follow the diary links on your computer, open the repository in a local preview.', '',
+             'The chapter links open the corresponding research in this repository.', '',
              ' · '.join(f'[Day {day}](#day-{day:02d})' for day in range(1, 32)), '']
     current = None
     for row in rows:
@@ -56,7 +56,7 @@ def question_markdown(rows):
             parts.extend([f'## Day {day:02d}', ''])
             current = day
         title = row['q'].replace('\\', '\\\\').replace('[', '\\[').replace(']', '\\]')
-        question = f"[{row['id']} · {title}](../edition/diary.html#en/day-{day:02d}/{row['id']})"
+        question = f"[{row['id']} · {title}]({PUBLIC_READER}#en/day-{day:02d}/{row['id']})"
         parts.append(f"- {question} · [Research notes](../{row['target']})")
     return '\n'.join(parts) + '\n'
 

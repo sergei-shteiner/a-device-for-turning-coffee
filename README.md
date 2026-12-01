@@ -2,6 +2,8 @@
 
 *A conceptual artwork and research diary by Sergei Shteiner. 31 days, 31 coffees, three conjectures.*
 
+**[Read the diary in English](https://sergei-shteiner.github.io/a-device-for-turning-coffee/edition/diary.html#en/day-01)** · **[Read the diary in Russian](https://sergei-shteiner.github.io/a-device-for-turning-coffee/edition/diary.html#ru/day-01)**
+
 The project began with a paper Sergei wrote with his brother Pavel Shteyner. On 30 October 2025 they posted *Comparing the numbers of subforests and subgraph-degree-tuples* on arXiv. They had proved that two counts agree. One counts the distinct row and column totals of tridiagonal matrices filled with zeros and ones. The other counts the ways to choose edges of a ladder graph without forming a cycle. Three conjectures from that paper became the questions Sergei would work on over coffee in November. [Read the paper on arXiv](https://arxiv.org/abs/2510.26936)
 
 For a week-long artists’ residency, Sergei had proposed *Viel Kaffee*. He imagined stacking his used takeaway cups into a sculpture and giving visitors the brothers’ paper as the exhibition catalogue. The residency turned down the proposal. Sergei carried out his own month-long version, testing the old description of a mathematician as a device for turning coffee into theorems.
@@ -10,7 +12,7 @@ On 1 November 2025, Sergei bought a large cappuccino for four euros at Barista B
 
 Between the two cappuccinos, Sergei kept a daily record of a mathematical experiment. Each entry names the drink, place, time and price, then records whatever the day produced. One cup marks a proof. Another marks a computer running through the night. The smallest cup prompts a question about how to stack the collection. By the time Sergei returns to the first café, he has drunk 31 coffees and can account for two of the three proofs he was looking for. What does the device turn coffee into on the other days? [The daily rule and the cups](topics/art/README.md) · [The last entry](research/diary-index.md#day-31)
 
-One year later, on “31 November” 2026 (1 December), Sergei returned to Barista Bäckerei and ordered the same large cappuccino. This time it cost €4.20. [Anniversary note in the diary](edition/diary.html#en/day-31/31.01)
+One year later, on “31 November” 2026 (1 December), Sergei returned to Barista Bäckerei and ordered the same large cappuccino. This time it cost €4.20. [Anniversary note in the diary](https://sergei-shteiner.github.io/a-device-for-turning-coffee/edition/diary.html#en/day-31/31.01)
 
 ## Exhibition
 
@@ -22,11 +24,11 @@ Sergei exhibited *A Device for Turning Coffee* at *Reiecta selecta*, his solo ex
 
 ## Read the diary
 
-Read the diary in [Russian](edition/diary.html#ru/day-01) or [English](edition/diary.html#en/day-01). From GitHub, download [the HTML file](edition/diary.html) and open it in a browser. It contains all 31 entries, their original page layouts and 174 replies from December 2026. Hover over a marked phrase or tap it to see the reply. Choose **Notes** for all the answers on the page, or **Reading text** to read the entry on a small screen.
+The diary contains all 31 entries, their original page layouts and 174 replies from December 2026. Hover over a marked phrase or tap it to see the reply. Choose **Notes** for all the answers on the page, or **Reading text** to read the entry on a small screen.
 
 “31 November” is the artist’s date for 1 December 2025. You can enter the diary through a date or an individual question. [Day-by-day index](research/diary-index.md) · [Question index](research/questions.md) · [Reader guide](edition/README.md)
 
-To browse the diary and the linked research chapters together, start the [local preview](edition/README.md#local-preview).
+You can also read offline. [Download the HTML diary](https://github.com/sergei-shteiner/a-device-for-turning-coffee/raw/refs/heads/main/edition/diary.html) · [Local preview with research chapters](edition/README.md#local-preview)
 
 ## What the three conjectures were
 

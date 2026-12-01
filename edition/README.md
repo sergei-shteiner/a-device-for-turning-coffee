@@ -1,8 +1,8 @@
 # Reading the diary
 
-The [diary](diary.html) opens in a browser. Its single HTML file contains the Russian original, the English translation and the replies written one year later. You can download the file and read it offline. Keeping it inside the repository also gives you access to the linked research chapters and Lean proofs.
+Open the diary in [English](https://sergei-shteiner.github.io/a-device-for-turning-coffee/edition/diary.html#en/day-01) or [Russian](https://sergei-shteiner.github.io/a-device-for-turning-coffee/edition/diary.html#ru/day-01). Both languages and the replies written one year later are also available in a single [HTML file for offline reading](https://github.com/sergei-shteiner/a-device-for-turning-coffee/raw/refs/heads/main/edition/diary.html). Keeping it inside the repository also gives you access to the linked research chapters and Lean proofs.
 
-Choose a language and a date. **Original page** shows the layout of the 2025 diary in Russian or its anniversary translation in English. **Reading text** lets you resize the type. Hover over an underlined phrase to see the reply, or click or tap to keep it open. With a keyboard, use Tab to reach a phrase, Enter to open it and Escape to close the note. **Notes** collects the full commentary for the day. [Try 12 November in Russian](diary.html#ru/day-12) · [Read it in English](diary.html#en/day-12)
+Choose a language and a date. **Original page** shows the layout of the 2025 diary in Russian or its anniversary translation in English. **Reading text** lets you resize the type. Hover over an underlined phrase to see the reply, or click or tap to keep it open. With a keyboard, use Tab to reach a phrase, Enter to open it and Escape to close the note. **Notes** collects the full commentary for the day. [Try 12 November in Russian](https://sergei-shteiner.github.io/a-device-for-turning-coffee/edition/diary.html#ru/day-12) · [Read it in English](https://sergei-shteiner.github.io/a-device-for-turning-coffee/edition/diary.html#en/day-12)
 
 You can also browse by date or by question. Each question in the index links to its reply in the diary and to the relevant research chapter. [Day-by-day guide](../research/diary-index.md) · [Question index](../research/questions.md)
 
@@ -19,7 +19,7 @@ Open the address printed in the terminal. Use **By day** or **All questions** to
 
 ## Editing and checks
 
-To edit a reply, open the HTML in a text editor, find the `reader-notes` block and search for the reply’s identifier. The English and Russian wording sits together under that identifier. For example, `12.01` is the first reply for 12 November. The `reader-pages` block holds the original page images, their transcribed words and the positions of the underlines. [Open reply 12.01](diary.html#en/day-12/12.01)
+To edit a reply, open the HTML in a text editor, find the `reader-notes` block and search for the reply’s identifier. The English and Russian wording sits together under that identifier. For example, `12.01` is the first reply for 12 November. The `reader-pages` block holds the original page images, their transcribed words and the positions of the underlines. [Open reply 12.01](https://sergei-shteiner.github.io/a-device-for-turning-coffee/edition/diary.html#en/day-12/12.01)
 
 After editing the commentary, refresh the Markdown question index and check the edition from the repository root with Python 3.10 or later.
 

@@ -4,7 +4,7 @@ Write $F(G)$ for the number of acyclic edge sets of $G$, including the empty set
 
 ## What was known when the diary closed
 
-The diary records two proofs by 1 December 2025. Steven Noble suggested reducing the bipartite case to indegree vectors of orientations. Sergei made the coordinatewise bijection explicit and observed that parallel edges settle the coloured conjecture. The diary credits AI with finding references, exploring ideas and writing code. In 2026 Benjamin Liber gave a proof for non-bipartite graphs. He credits the Bolzano system with finding the key argument and Václav Rozhoň with communicating it. [The letter on 3 November](../../edition/diary.html#en/day-03) · [The final entry](../../edition/diary.html#en/day-31) · [Liber, v2, introduction and acknowledgements](https://arxiv.org/html/2603.02151v2)
+The diary records two proofs by 1 December 2025. Steven Noble suggested reducing the bipartite case to indegree vectors of orientations. Sergei made the coordinatewise bijection explicit and observed that parallel edges settle the coloured conjecture. The diary credits AI with finding references, exploring ideas and writing code. In 2026 Benjamin Liber gave a proof for non-bipartite graphs. He credits the Bolzano system with finding the key argument and Václav Rozhoň with communicating it. [The letter on 3 November](https://sergei-shteiner.github.io/a-device-for-turning-coffee/edition/diary.html#en/day-03) · [The final entry](https://sergei-shteiner.github.io/a-device-for-turning-coffee/edition/diary.html#en/day-31) · [Liber, v2, introduction and acknowledgements](https://arxiv.org/html/2603.02151v2)
 
 ### Conjecture 2
 

@@ -373,6 +373,7 @@ main {
       },
       "close": "Close",
       "chapter": "Local chapter",
+      "onlineChapter": "Research chapter on GitHub",
       "source": "Source",
       "notes": "Notes",
       "cover": "Cover",
@@ -396,6 +397,7 @@ main {
       },
       "close": "Закрыть",
       "chapter": "Локальная глава",
+      "onlineChapter": "Раздел исследования на GitHub",
       "source": "Источник",
       "notes": "Комментарии",
       "cover": "Обложка",
@@ -5866,11 +5868,10 @@ function article(question) {
     tag('p', question.a)
   );
   const links = tag('p');
-  links.append(
-    anchor(copy().chapter, '../' + question.target),
-    ' · ',
-    anchor('GitHub', settings.github + '/' + question.target)
-  );
+  if (!location.hostname.endsWith('.github.io')) {
+    links.append(anchor(copy().chapter, '../' + question.target), ' · ');
+  }
+  links.append(anchor(copy().onlineChapter, settings.github + '/' + question.target));
   if (question.url) {
     links.append(' · ', anchor(copy().source, question.url));
   }

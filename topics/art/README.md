@@ -4,7 +4,7 @@ The questions in Sergei’s diary came from the paper he wrote with his brother 
 
 ## The daily rule
 
-One coffee marks one day working on the paper’s three conjectures. A page records the drink, place, time and price alongside the mathematics he managed that day. Searching for an article, running a program, corresponding with a mathematician and going a day without a proof all leave entries. The cups gave the month a visible count while the research advanced at its own pace. The cover records the result of the original experiment as 31 coffees and two hypotheses proved out of three. [Original cover](../../edition/diary.html#ru/day-00) · [Shteiner and Shteyner, 2025](https://arxiv.org/abs/2510.26936)
+One coffee marks one day working on the paper’s three conjectures. A page records the drink, place, time and price alongside the mathematics he managed that day. Searching for an article, running a program, corresponding with a mathematician and going a day without a proof all leave entries. The cups gave the month a visible count while the research advanced at its own pace. The cover records the result of the original experiment as 31 coffees and two hypotheses proved out of three. [Original cover](https://sergei-shteiner.github.io/a-device-for-turning-coffee/edition/diary.html#ru/day-00) · [Shteiner and Shteyner, 2025](https://arxiv.org/abs/2510.26936)
 
 ## Cup stacking
 

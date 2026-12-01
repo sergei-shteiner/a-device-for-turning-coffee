@@ -17,6 +17,7 @@ except ImportError as exc:
 
 ROOT = Path(__file__).resolve().parents[1]
 DIARY = '/edition/diary.html'
+PUBLISHED_DIARY = 'https://sergei-shteiner.github.io/a-device-for-turning-coffee' + DIARY
 HTML_TYPE = 'text/html; charset=utf-8'
 NAV_ITEMS = (
     (DIARY + '#ru/day-01', 'Diary', 'Дневник'),
@@ -131,11 +132,20 @@ def math_rule(renderer, tokens, index, options, env):
     return math_html(token.content, display) + ('\n' if display else '')
 
 
+def preview_link(renderer, tokens, index, options, env):
+    token = tokens[index]
+    url, marker, fragment = token.attrGet('href').partition('#')
+    if url == PUBLISHED_DIARY:
+        token.attrSet('href', DIARY + marker + fragment)
+    return renderer.renderToken(tokens, index, options, env)
+
+
 MARKDOWN = MarkdownIt('commonmark', {'html': False}).enable(['table', 'strikethrough'])
 MARKDOWN.inline.ruler.before('text', 'math_inline', inline_math)
 MARKDOWN.block.ruler.before('fence', 'math_block', block_math, {'alt': ['paragraph']})
 MARKDOWN.add_render_rule('math_inline', math_rule)
 MARKDOWN.add_render_rule('math_block', math_rule)
+MARKDOWN.add_render_rule('link_open', preview_link)
 
 
 def render_markdown(source):

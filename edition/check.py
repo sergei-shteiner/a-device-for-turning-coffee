@@ -9,7 +9,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
-from build import load_reader, question_markdown
+from build import PUBLIC_READER, load_reader, question_markdown
 
 ROOT = Path(__file__).resolve().parents[1]
 EDITION = ROOT / 'edition'
@@ -43,9 +43,12 @@ def anchors(path):
 
 def check_target(base, target, routes):
     link = urlsplit(target)
-    if link.scheme or link.netloc:
+    if link._replace(fragment='').geturl() == PUBLIC_READER:
+        path = READER
+    elif link.scheme or link.netloc:
         return
-    path = (base / unquote(link.path)).resolve()
+    else:
+        path = (base / unquote(link.path)).resolve()
     require(path.is_relative_to(ROOT) and path.exists(), f'Missing file: {target}')
     fragment = unquote(link.fragment)
     if path.suffix == '.md' and fragment:
@@ -206,7 +209,7 @@ def verify_markdown(reader, routes):
     links = markdown_targets(index)
     for day, page in enumerate(reader['editions']['en']):
         for item in page['items']:
-            route = f"../edition/diary.html#en/day-{day:02d}/{item['id']}"
+            route = f"{PUBLIC_READER}#en/day-{day:02d}/{item['id']}"
             require(links.count(route) == 1, f'Missing or repeated question in index: {route}')
             require('../' + item['target'] in links, f"Question index is missing chapter for {item['id']}")
     print(f'{len(files)} Markdown files and the question index verified.')
